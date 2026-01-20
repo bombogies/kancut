@@ -1,1 +1,1 @@
-# kancut
+apa lo ajing
